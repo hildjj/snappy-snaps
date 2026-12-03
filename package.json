@@ -30,16 +30,16 @@
   "homepage": "https://github.com/i-like-robots/snappy-snaps",
   "dependencies": {
     "callsites": "^4.2.0",
-    "chalk": "^5.6.2",
-    "serialize-javascript": "^7.0.3"
+    "chalk": "^6.0.1",
+    "serialize-javascript": "^7.1.4"
   },
   "devDependencies": {
     "@eslint/js": "10.0.1",
-    "eslint": "^10.0.2",
-    "globals": "^17.4.0",
+    "eslint": "^10.16.0",
+    "globals": "^17.15.0",
     "husky": "^9.1.7",
-    "lint-staged": "^16.3.1",
-    "prettier": "^3.8.1"
+    "lint-staged": "^17.6.3",
+    "prettier": "^3.10.2"
   },
   "engines": {
     "node": ">=20"
